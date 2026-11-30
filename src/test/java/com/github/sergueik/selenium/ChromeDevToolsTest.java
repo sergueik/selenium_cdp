@@ -29,24 +29,24 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.devtools.DevTools;
 import org.openqa.selenium.devtools.HasDevTools;
 
-// import org.openqa.selenium.devtools.v157.target.model.SessionID;
+// import org.openqa.selenium.devtools.v158.target.model.SessionID;
 import org.openqa.selenium.devtools.idealized.target.model.SessionID;
-import static org.openqa.selenium.devtools.v157.performance.Performance.disable;
-import static org.openqa.selenium.devtools.v157.performance.Performance.enable;
-import static org.openqa.selenium.devtools.v157.performance.Performance.getMetrics;
-import org.openqa.selenium.devtools.v157.browser.Browser;
-import org.openqa.selenium.devtools.v157.browser.Browser.GetWindowForTargetResponse;
-import org.openqa.selenium.devtools.v157.browser.model.Bounds;
-import org.openqa.selenium.devtools.v157.browser.model.WindowID;
-import org.openqa.selenium.devtools.v157.input.Input;
-import org.openqa.selenium.devtools.v157.input.Input.DispatchKeyEventType;
-import org.openqa.selenium.devtools.v157.log.Log;
-import org.openqa.selenium.devtools.v157.network.Network;
-import org.openqa.selenium.devtools.v157.network.model.Headers;
-import org.openqa.selenium.devtools.v157.page.Page;
-import org.openqa.selenium.devtools.v157.page.model.ScriptIdentifier;
-import org.openqa.selenium.devtools.v157.performance.Performance;
-import org.openqa.selenium.devtools.v157.performance.model.Metric;
+import static org.openqa.selenium.devtools.v158.performance.Performance.disable;
+import static org.openqa.selenium.devtools.v158.performance.Performance.enable;
+import static org.openqa.selenium.devtools.v158.performance.Performance.getMetrics;
+import org.openqa.selenium.devtools.v158.browser.Browser;
+import org.openqa.selenium.devtools.v158.browser.Browser.GetWindowForTargetResponse;
+import org.openqa.selenium.devtools.v158.browser.model.Bounds;
+import org.openqa.selenium.devtools.v158.browser.model.WindowID;
+import org.openqa.selenium.devtools.v158.input.Input;
+import org.openqa.selenium.devtools.v158.input.Input.DispatchKeyEventType;
+import org.openqa.selenium.devtools.v158.log.Log;
+import org.openqa.selenium.devtools.v158.network.Network;
+import org.openqa.selenium.devtools.v158.network.model.Headers;
+import org.openqa.selenium.devtools.v158.page.Page;
+import org.openqa.selenium.devtools.v158.page.model.ScriptIdentifier;
+import org.openqa.selenium.devtools.v158.performance.Performance;
+import org.openqa.selenium.devtools.v158.performance.model.Metric;
 
 /**
  * Selected test scenarios for Selenium Chrome Developer Tools Selenium 4 bridge
