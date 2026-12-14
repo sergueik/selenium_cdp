@@ -15,15 +15,15 @@ import org.junit.Before;
 import org.junit.Test;
 
 import org.openqa.selenium.devtools.DevToolsException;
-import org.openqa.selenium.devtools.v158.dom.DOM;
-import org.openqa.selenium.devtools.v158.dom.model.BackendNodeId;
-import org.openqa.selenium.devtools.v158.dom.model.NodeId;
-import org.openqa.selenium.devtools.v158.dom.model.RGBA;
-import org.openqa.selenium.devtools.v158.overlay.Overlay;
-import org.openqa.selenium.devtools.v158.page.Page;
-import org.openqa.selenium.devtools.v158.page.model.Frame;
-import org.openqa.selenium.devtools.v158.page.model.FrameId;
-import org.openqa.selenium.devtools.v158.page.model.FrameTree;
+import org.openqa.selenium.devtools.v159.dom.DOM;
+import org.openqa.selenium.devtools.v159.dom.model.BackendNodeId;
+import org.openqa.selenium.devtools.v159.dom.model.NodeId;
+import org.openqa.selenium.devtools.v159.dom.model.RGBA;
+import org.openqa.selenium.devtools.v159.overlay.Overlay;
+import org.openqa.selenium.devtools.v159.page.Page;
+import org.openqa.selenium.devtools.v159.page.model.Frame;
+import org.openqa.selenium.devtools.v159.page.model.FrameId;
+import org.openqa.selenium.devtools.v159.page.model.FrameTree;
 
 /**
  * Selected test scenarios for Selenium Chrome Developer Tools Selenium 4 bridge
